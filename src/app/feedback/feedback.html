@@ -1,0 +1,2 @@
+<button type="button" class="feedback-btn" [class.floating]="!isPopupOpen" (click)="openPopup()">Feedback</button>
+<app-feedback-form [isPopupOpen]="isPopupOpen" (closePopupEvent)="closePopup($event)"></app-feedback-form>
